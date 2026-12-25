@@ -1,0 +1,4 @@
+# OpenViking local workspace config and runtime artifacts
+.openviking/config.local.json
+.openviking/media/
+.openviking/downloads/
